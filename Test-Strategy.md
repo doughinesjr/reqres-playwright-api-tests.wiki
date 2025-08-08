@@ -18,12 +18,12 @@ Playwright: Chosen for a few reasons:
 * Playwright allows me to be very clear in how I structure my reusable components (helpers, data files, and schemas), as opposed to Postman. Clarity is important for me when working with new teammates.
 
 ## Code Structure
-- Breakdown of major folders at the root level
+Breakdown of major folders at the root level
   - **tests**: Contains list of test spec files. Specs are organized by major functionality (create new user, update user, get all users, get single user, and delete user)
   - **helpers**: Contains helper function for schema validation reused across spec files. 
   - **schemas**: Contains schemas used to do schema validation. We expect data to be in this format when coming from the API
 
-## Defects:
+## Defects
 While running tests, I noticed many issues with this user management API. Here are some brief descriptions for the sake of time. I kept my tests running with failures, and did not skip them. See the full report to know all of the cases that fail.
 1. When creating and updating users, users aren't persisted. This API only seems to be for quick request and response validation.
 2. There isn't any validation on the API for required fields, bounds checking, data type restriction, or any detail schema validation. In many instances, the API will still return a success even if the data seems to be invalid.
