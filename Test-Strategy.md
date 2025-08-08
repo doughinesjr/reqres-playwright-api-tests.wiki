@@ -21,7 +21,7 @@ Playwright: Chosen for a few reasons:
 
 ## Code Structure
 - Breakdown of major folders at the root level
-  - **tests**: Contains list of test spec files. Tests are organized by major functionality (create new user, update user, get all users, get single user, and delete user)
+  - **tests**: Contains list of test spec files. Specs are organized by major functionality (create new user, update user, get all users, get single user, and delete user)
   - **helpers**: Contains helper function for schema validation reused across spec files. 
   - **schemas**: Contains schemas used to do schema validation. We expect data to be in this format when coming from the API
 
