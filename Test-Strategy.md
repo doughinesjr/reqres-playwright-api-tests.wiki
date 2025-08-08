@@ -1,5 +1,7 @@
 This project uses Playwright's API testing capabilities to validate the endpoints provided by Reqres. The strategy focuses on ensuring correctness of API behavior through automated tests integrated with CI.
 
+## Scope
+
 ## Test Types
 * Positive Tests: Verify that the API returns expected responses for valid inputs (e.g., successful user creation, retrieval).
 * Negative Tests: Ensure the API handles invalid or unexpected inputs correctly (e.g., invalid page numbers, missing parameters).
@@ -21,4 +23,10 @@ Playwright: Chosen for a few reasons:
   - **tests**: Contains list of test spec files. Specs are organized by major functionality (create new user, update user, get all users, get single user, and delete user)
   - **helpers**: Contains helper function for schema validation reused across spec files. 
   - **schemas**: Contains schemas used to do schema validation. We expect data to be in this format when coming from the API
+
+## Defects:
+While running tests, I noticed many issues with this user management API. Here are some brief descriptions for the sake of time. I kept my tests running with failures, and did not skip them. See the full report to know all of the cases that fail.
+1. When creating and updating users, users actually don't seem to be added to a database of full list of users. This API only seems to be for quick request and response validation. 
+2. There isn't any validation for missing or required fields on the API for the major. In many instances, the API will still return a success even if the data seems to be invalid.
+3. There is no checking for ID when updating, retrieving, or deleting users. For deletion, even if the ID doesn't exist, the system will show that the deletion was successful. 
 
