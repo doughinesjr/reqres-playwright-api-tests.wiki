@@ -7,6 +7,9 @@ This project uses Playwright's API testing capabilities to validate the endpoint
 * Schema Validation: A schema validation step can be added to confirm API responses conform to a defined structure.
 * Response Time Tests: Ensure major API calls return under a certain duration.
 
+## Out of Scope
+* Performance Testing: ReqRes website noted only 100 calls per day for the version I have access to
+
 ## Test Planning
 Take a look at my mind map [here](https://xmind.ai/share/9BMZlbTE) to see the the areas covered. I used a mind map to brainstorm a list of comprehensive test cases.
 
