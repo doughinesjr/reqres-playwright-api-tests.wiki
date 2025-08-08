@@ -9,9 +9,6 @@ This project uses Playwright's API testing capabilities to validate the endpoint
 ## Test Planning
 Take a look at my mind map [here](https://xmind.ai/share/9BMZlbTE) to see the the areas covered. I used a mind map to brainstorm a list of comprehensive test cases.
 
-Link to [Mind Map](https://xmind.ai/share/9BMZlbTE)
-
-
 ## Tool Selection
 Playwright: Chosen for a few reasons:
 * Native support of API testing and integration with modern CI pipelines. 
