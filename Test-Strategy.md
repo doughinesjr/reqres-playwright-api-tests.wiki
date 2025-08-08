@@ -33,7 +33,5 @@ While running tests, I noticed many issues with this user management API. Here a
 3. There is no checking for ID when updating, retrieving, or deleting users. For deletion, even if the ID doesn't exist, the system will show that the deletion was successful. 
 
 ## Expected Test Results
-14 passed
-2 skipped
-10 failed
+14 passed, 2 skipped, 10 failed
 
